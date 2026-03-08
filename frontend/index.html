@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Per User</title>
+  <!-- ethers.js via CDN -->
+  <script src="https://cdn.ethers.io/lib/ethers-6.13.2.umd.min.js" type="text/javascript"></script>
+  <!-- seu app.js depois -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <h1>Weather Oracle - Arbitrum Sepolia</h1>
+
+  <button id="connectWallet">Conectar Wallet</button>
+  <p id="account"></p>
+
+  <input type="text" id="cityInput" placeholder="Digite a cidade (ex: Rio de Janeiro)" />
+  <button id="requestTemp">Pedir Temperatura</button>
+
+  <h2>Minha Temperatura Atual</h2>
+  <p id="weatherDisplay">Carregando...</p>
+
+</body>
+</html>
